@@ -65,6 +65,12 @@ These races will be met with at least some additional difficulty when interactin
 
 Characters made for this campaign should be from (or have been residing in for some time in) [a region of the Ravenloft setting, The Core](http://www.fraternityofshadows.com/PortraitHall/JesterMaps/CoreMistyBordersPoster.png) (Barovia can be found in the South of this map). The DM will be happy to help you out with selecting somewhere, but this should be easily massagable with whatever backstory you choose. Remember that your character's personality is more important than your backstory—particularly in the initial stages—and the two will be a collaborative effort between you and the DM as the campaign progressees, so don't stress about it too much.
 
+The GM encourages you to consider hidden tragedies, impossible goals, and regrets in your character past. PCs don’t need to be “dark and edgy” (you should definitely have some light aspects to balance the character out), but some great desire informed by a past mistake, loss, or failure is an easy and thematic wrinkle to add. Consider these three broad categories:
+* The PC is a broken creature searching for healing or redemption.
+* The PC is a lost soul searching for kinship or purpose.
+* The PC has lost or been abandoned by someone or something important to them, and are attempting to regain it.
+
+
 
 
 ## Campaign Mechanics
