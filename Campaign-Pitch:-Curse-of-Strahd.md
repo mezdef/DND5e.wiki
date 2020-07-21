@@ -102,11 +102,11 @@ This campaign will employ a homebrew version of the PHB Madness mechanics. These
 | Stress Level x Party Members (4) | Affliction Range (d12) | Effect                                           |
 | -------------------------------- | ---------------------- | ------------------------------------------------ |
 | 1 (4)                            | NA                     |                                                  |
-| 2 (8)                            | 1                      | Disadvantage on Int, Wis, and Cha Ability Checks |
-| 3 (12)                           | 1-2                    | Roll for Initiative with disadvantage            |
-| 4 (16)                           | 1-3                    | Sleep does not heal Exhaustion (nightmares)      |
-| 5 (20)                           | 1-5                    | Disadvantage on INT, WIS, CHA Saving Throws      |
-| 6 (24)                           | 1-8                    | Any Initiative check is reduced to 0             |
+| 2 (8)                            | 1                      | ??                                               |
+| 3 (12)                           | 1-2                    | ??                                               |
+| 4 (16)                           | 1-3                    | ??                                               |
+| 5 (20)                           | 1-5                    | ??                                               |
+| 6 (24)                           | 1-8                    | ??                                               |
 
 #### Stress
 
