@@ -5,9 +5,9 @@
 
 
 
-I will be running the Curse of Strahd campaign. This is a Gothic Horror setting for D&D with an eatern european flavor. I plan to modify the campaign module as I see fit to suit the group.
+I will be running the Curse of Strahd campaign. This is a Gothic Horror setting for D&D with an Eastern European flavor. I plan to modify the campaign module as I see fit to suit the group.
 
-- **Campaign Length**: 6+ Months. This is likley optimistic, but I will do my best to keep things running and prevent any bog down, the goal is to achieve a satisfying conclusion.
+- **Campaign Length**: 6+ Months. This is likely optimistic, but I will do my best to keep things running and prevent any bog down, the goal is to achieve a satisfying conclusion.
 
 These are my ball-park assumptions for this campaign:
 
@@ -44,7 +44,7 @@ Any good horror content needs to be punctuated by humor and levity to make the m
 
 #### Character Races
 
-This campaign is set in the Raveloft campain setting (a demiplane). Ravenloft is a homogenous setting and dosen't feature a lot of the more wild races normally found on Toril (forgotten realms); Barovia is rife with terrors and visitors are rare, so the populace will be weary and supersitious of anything vaguely threatening. It is recommended you choose form the following races:
+This campaign is set in the Raveloft campaign setting (a demiplane). Ravenloft is a homogenous setting and doesn't feature a lot of the more wild races normally found on Toril (forgotten realms); Barovia is rife with terrors and visitors are rare, so the populace will be weary and superstitious of anything vaguely threatening. It is recommended you choose form the following races:
 
 - Human (most common, default)
 
@@ -63,7 +63,7 @@ These races will be met with at least some additional difficulty when interactin
 
 #### Character Backgrounds
 
-Characters made for this campaign should be from (or have been residing in for some time in) [a region of the Ravenloft setting, The Core](http://www.fraternityofshadows.com/PortraitHall/JesterMaps/CoreMistyBordersPoster.png) (Barovia can be found in the South of this map). The DM will be happy to help you out with selecting somewhere, but this should be easily massagable with whatever backstory you choose. Remember that your character's personality is more important than your backstory—particularly in the initial stages—and the two will be a collaborative effort between you and the DM as the campaign progressees, so don't stress about it too much.
+Characters made for this campaign should be from (or have been residing in for some time in) [a region of the Ravenloft setting, The Core](http://www.fraternityofshadows.com/PortraitHall/JesterMaps/CoreMistyBordersPoster.png) (Barovia can be found in the South of this map). The DM will be happy to help you out with selecting somewhere, but this should be easily workable with whatever backstory you choose. Remember that your character's personality is more important than your backstory—particularly in the initial stages—and the two will be a collaborative effort between you and the DM as the campaign progresses, so don't stress about it too much.
 
 The GM encourages you to consider hidden tragedies, impossible goals, and regrets in your character past. PCs don’t need to be “dark and edgy” (you should definitely have some light aspects to balance the character out), but some great desire informed by a past mistake, loss, or failure is an easy and thematic wrinkle to add. Consider these three broad categories:
 * The PC is a broken creature searching for healing or redemption.
@@ -78,10 +78,10 @@ This campaign will employ a homebrew version of the PHB Madness mechanics. These
 
 ### Stress: Terror, Horror, and Anguish
 
-> Stress represents the psychological toll the experience of adventuring amongst monsters and monsterous things. 
+> Stress represents the psychological toll the experience of adventuring amongst monsters and monstrous things. 
 
 - **Terror**: induced by frightening sights, unknown threats, and Shocks; it induces feelings of unease, dread, and panic
-- **Horror**: induced by sights beyond a character’s comprehension, unnatural phenomena, and unthinkable events; it induces feelings of incomprehension, bewilderment, histeria
+- **Horror**: induced by sights beyond a character’s comprehension, unnatural phenomena, and unthinkable events; it induces feelings of incomprehension, bewilderment, hysteria
 - **Anguish**: induced by revolting sights or smells, experience of great loss, Events anathema to a character’s beliefs or morals; it induces feelings of unease, dread, and panic
 
 #### Stress
@@ -127,12 +127,12 @@ This campaign will employ a homebrew version of the PHB Madness mechanics. These
 
 #### Callous
 
-| d6   | Affliction (loss) | Terror (Wis)   | Horror (Int)  | Anguish (Cha) |
-| ---- | ----------------- | -------------- | ------------- | ------------- |
-| 1    | Morality          | Ends and Means | Good and Evil | Human Nature  |
-| 2    | Excitement        | Amazement      | Wonder        | Whimsy        |
-| 3    | Passion           | Depth          | Speed         | Volume        |
-| 4    | Empathy           | Needs          | Feelings      | Desires       |
-| 5    | Consequence       | Short Term     | Long Term     | Cumulative    |
-| 6    | Joy               | Anticipation   | Discovery     | Acomplishment |
+| d6   | Affliction (loss) | Terror (Wis)   | Horror (Int)  | Anguish (Cha)  |
+| ---- | ----------------- | -------------- | ------------- | -------------- |
+| 1    | Morality          | Ends and Means | Good and Evil | Human Nature   |
+| 2    | Excitement        | Amazement      | Wonder        | Whimsy         |
+| 3    | Passion           | Depth          | Speed         | Volume         |
+| 4    | Empathy           | Needs          | Feelings      | Desires        |
+| 5    | Consequence       | Short Term     | Long Term     | Cumulative     |
+| 6    | Joy               | Anticipation   | Discovery     | Accomplishment |
 
